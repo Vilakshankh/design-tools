@@ -1,0 +1,52 @@
+@font-face {
+  font-family: 'Aurix';
+  src:
+    url('./assets/fonts/Aurix-Regular.otf') format('opentype'),
+    url('./assets/fonts/Aurix-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: 'Aurix', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.5em;
+  padding: 8vw;
+  transition: background-color 0.2s ease;
+}
+
+.stage p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.stage .meta {
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.55;
+}
