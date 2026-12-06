@@ -52,7 +52,7 @@ function App() {
           Aurix Regular · {t.fontSize}px / {t.lineHeight}
         </p>
       </main>
-      <DialRoot />
+      <DialRoot productionEnabled />
     </>
   )
 }
